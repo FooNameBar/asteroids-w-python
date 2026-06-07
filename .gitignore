@@ -11,5 +11,6 @@ wheels/
 
 # logging
 game_state.jsonl
+game_events.jsonl
 
 .git/
